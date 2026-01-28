@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+ENV/
+
+# Environment variables (SECURITY!)
+.env
+
+# Project specific data (Too large for Git)
+data/processed/
+data/embeddings/
+# data/raw/는 옵션입니다. 샘플 PDF 하나 정도 공유하길 원하시면 주석처리 하시고,
+# 보안이 중요하다면 그대로 두세요.
+data/raw/*.pdf
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Database
+*.sqlite3
